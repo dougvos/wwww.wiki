@@ -6,12 +6,14 @@ I'm trying to develop standards, and universal methods for referencing "real wor
 On these wiki pages various AI chatbots, and GitHub experts are referenced.
 ## AI chatbots and agents
 We'll need standards for referencing AI ChatBots, LLMs, and AI agents like those listed below:
+* Alexa?
 * ChatGPT
 * Claude
 * CoPilot
 * Gemini
 * Grok
 * Groq
+* Siri?
 
 ## People
 People can be referenced by their Github username, LinkedIn profile, X ID (username), and other standard ways to refer to people. Some examples:
