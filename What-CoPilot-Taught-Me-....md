@@ -1,4 +1,4 @@
-# What CoPilot Taught Me About MD Files and GitHub Wiki Pages
+# What CoPilot and Grok Taught Me About MD Files and GitHub Wiki Pages
 
 ## Introduction
 
@@ -50,6 +50,17 @@ Markdown (.md) files and GitHub wiki pages are essential tools for documenting y
 - **Markdown Preview Enhanced:** Advanced preview features for Markdown files.
 
 ---
+
+## 6. Issues Observed
+- **Title Repeats?** On my local file system, my MD files start with the H1 (tag) MD symbol and title of the page. I'm not comfortable with how it says the same thing twice, so I also asked Grok about it. See the image below from the first version of the page, show the repeating title.
+
+![An example of the repeating title issue, on github wiki pages.](https://pbs.twimg.com/grok-img-share/1941423022058962944.jpg)
+
+
+## 7. What Grok Said about the Issue
+See [Grok's observations, suggestions, and work arounds.](https://x.com/i/grok/share/8IMneSN9c6DTYnExIMwIZ4wap)
+ 
+
 
 ## Conclusion
 
