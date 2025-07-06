@@ -1,3 +1,5 @@
+## What is an easy text editor I can use with WSL Ubuntu distribution?
+
 For an **easy text editor for programming** on your WSL Ubuntu distribution, consider the following options:
 
 - **Nano**: A simple, terminal-based editor that's pre-installed on Ubuntu. It's very beginner-friendly and ideal for quick edits directly in the terminal. Just type `nano filename` to start editing.
