@@ -7,7 +7,7 @@ Maybe some future project can tackle WHY.
 # Who
 On these wiki pages various AI chatbots, and GitHub experts are referenced.
 ## AI chatbots and agents
-We'll need standards for referencing AI ChatBots, LLMs, and AI agents like those listed below:
+We'll need standards for referencing AI ChatBots, and AI Agents like the examples listed below:
 * Alexa?
 * ChatGPT
 * Claude
